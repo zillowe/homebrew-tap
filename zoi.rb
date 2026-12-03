@@ -3,36 +3,36 @@
 class Zoi < Formula
   desc "Advanced Package Manager & Environment Orchestrator"
   homepage "https://gitlab.com/zillowe/zillwen/zusty/zoi"
-  version "1.29.32"
+  version "1.29.33"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-macos-arm64.tar.zst"
-      sha256 "fccf7f36d35840245146827b4f6a67a83ab403af365dc43c0d491cdbbfd15667"
+      sha256 "181b3d33812fdb966e0f39002b7da445fda6820dc630c10d1e64e7cb4d792658"
     end
 
     if Hardware::CPU.intel?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-macos-amd64.tar.zst"
-      sha256 "2469f8ce97b49a3eb168c6e7bf2a0048201058de93c809f43d2f399ee1a63d55"
+      sha256 "b0dd1d7027d974c6231dc0921ee4e32230034d263e969f4b6137891e5f399bc5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-linux-amd64.tar.zst"
-      sha256 "6d10d5bfd9866aafa103f2e9fd8dcf9665ab3bacb0b0ea807d4f692b21183ab5"
+      sha256 "d3110c289e97f774313a3607f7c63ed835a2ae880208b369c05c245dbccde502"
     end
 
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-linux-arm64.tar.zst"
-      sha256 "f5c6a68405f5b8956467b1a7b4156658216f682fe0dc8743c2997a09bc244290"
+      sha256 "d88e4f0c3a07ef4f0bed5429e8b452232ba7088ed0a20e0e9d2a52eea1854ab9"
     end
   end
 
   resource "zoi-man-1" do
     url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi.1"
-    sha256 "5d77f0f8aee9427cad6597a1763a0ba8c678e63261e9a51d0f7ba0eb6c1d95ba"
+    sha256 "9ba9baa72b2568049d25c8c53ab01563531e85b9a3da9f52a500756063d2ff80"
   end
 
   resource "zoi-rs-man-3" do
