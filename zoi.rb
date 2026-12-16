@@ -3,46 +3,46 @@
 class Zoi < Formula
   desc "Advanced Package Manager & Environment Orchestrator"
   homepage "https://gitlab.com/zillowe/zillwen/zusty/zoi"
-  version "1.35.3"
+  version "1.35.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-macos-arm64.tar.zst"
-      sha256 "cdd56aa05c29402dcc7d70debd94a99c3807b132e8803fdc2216f0fe78e138b2"
+      sha256 "b7757fd071b5054ea0d1e7a2f15b6dffbeca747e4e775bc2c0331f26ea0cfc5c"
     end
 
     if Hardware::CPU.intel?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-macos-amd64.tar.zst"
-      sha256 "62bad4278e2ab25d35919f6f9611aae51a370732507ee6abf1165a2fc1e9e933"
+      sha256 "09c61464e20a70d428e9bf8cddcfa1edeb77dc9c30ecc4034086f8ed5b4851bb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-linux-amd64.tar.zst"
-      sha256 "9b3a3667680c282483d43a1205f6b9acae939783b33f431158fe7d48f306ca81"
+      sha256 "0a66eed0abf57e0a5c0b1a91bb131d58531a0c333aa9e4fd26caf9b69916d2ac"
     end
 
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
       url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-linux-arm64.tar.zst"
-      sha256 "7fd9f057b84bde75d905f55f6f9bab2daa47df5b06b6695a33dd5e3479147101"
+      sha256 "e6fd3ce8172ea32d9e6812beb85963f036e1e43164887dca5f7f98b258884423"
     end
   end
 
   resource "zoi-man-1" do
     url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi.1"
-    sha256 "70ad9754951097c418c424df006c820eb30a9df9353a2fe14d126b153b87fe34"
+    sha256 "0994dd6163a4e557477eee74c59f31660c26a782554f056269537a7ce85a7f47"
   end
 
   resource "zoi-rs-man-3" do
     url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-rs.3"
-    sha256 "e95a1aaab25222b8ec254d2780f36df5e806c814f4ebc819ee0e4108d59fc8fe"
+    sha256 "f0b4e37ab2856330a71ef7289ec7ce255d8f67edf10c75d32585664041ff3046"
   end
 
   resource "zoi-lua-man-5" do
     url "https://gitlab.com/zillowe/zillwen/zusty/zoi/-/releases/Prod-Release-#{version}/downloads/zoi-lua.5"
-    sha256 "999954ebb64334a8704ebe1dd939d4a3617223cb459c01b1bcbc789d260139a0"
+    sha256 "62c939f0cbf30961a875dc37e1148ba0767674494fedd3e14dd6f59fbe4b0b2d"
   end
 
   def install
